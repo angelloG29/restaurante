@@ -1,0 +1,30 @@
+.fondo{
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/b9/15/9e/salon-principal.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 40rem;
+}
+.color{
+    color: rgb(255, 255, 255);
+}
+.imagen{
+    padding-left: 20%;
+    padding-top: 10%;
+
+}
+.bot{
+    background-color: rgb(226, 186, 43);
+}
+.bot1{
+    background-color: rgba(240, 248, 255, 0);
+}
+.fondo1{
+    background-color: rgb(255, 255, 255);
+    height: 20rem;
+}
+.fondo2{
+    background-color: rgb(133, 133, 133);
+    height: 70rem;
+
+}
